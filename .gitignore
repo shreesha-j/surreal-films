@@ -1,0 +1,12 @@
+# renders, films and sounds: never in git (finished films are on Google Drive)
+*/out/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.log
+*.pid
+__pycache__/
+.DS_Store
